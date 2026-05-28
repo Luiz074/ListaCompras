@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Lista de Compras</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <h1>Lista de Compras</h1>
+
+    <div class="input-row">
+      <input id="itemInput" type="text" placeholder="Adicione um item..." />
+      <button id="addButton" type="button">Adicionar</button>
+    </div>
+
+    <ul id="shoppingList" class="list"></ul>
+
+    <div class="empty-state" id="emptyState">Nenhum item ainda. Adicione algo para começar.</div>
+
+    <div class="footer">
+      <button id="clearCompletedButton" type="button">Limpar comprados</button>
+      <button id="clearAllButton" type="button">Limpar tudo</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
